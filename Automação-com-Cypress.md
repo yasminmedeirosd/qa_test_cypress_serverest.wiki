@@ -60,6 +60,9 @@ Quando clica em “Excluir” no produto da lista
 Então o produto deverá ser excluído normalmente visualizando a mensagem "Seu carrinho está vazio"
 
 
+***
+
+
 ## Integração: API
 Os cenários automatizados foram:
 * Realizar login;
