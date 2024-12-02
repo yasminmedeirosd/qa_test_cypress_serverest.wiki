@@ -11,15 +11,10 @@ Os cenários automatizados foram:
 **CT001** – Realizar cadastro com sucesso
 
    Dado que o usuário acessa o Serverest
-
    Quando clica em “Cadastre-se”
-
    E preenche os campos referente ao cadastro com dados corretos
-
    E clica em “Cadastrar”
-
    Então deverá ter o cadastro realizado com sucesso visualizando a mensagem "Cadastro realizado com sucesso"
-
    E ser direcionado para a Home
 
 **CT002**– Realizar login com sucesso
