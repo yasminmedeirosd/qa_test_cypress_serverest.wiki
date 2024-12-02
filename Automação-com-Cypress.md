@@ -23,6 +23,8 @@ Os cenários automatizados foram:
 
    E ser direcionado para a Home
 
+***
+
 **CT002**– Realizar login com sucesso
 
 Dado que o usuário acessa o Serverest
@@ -33,6 +35,9 @@ E clica em “Entrar”
 
 Então deverá ser direcionado para a home do Serverest
 
+***
+
+
 **CT003** –  Realizar adição de Produto na lista de compras 
 
 Dado que o usuário realiza login no Serverest
@@ -40,6 +45,9 @@ Dado que o usuário realiza login no Serverest
 Quando clica em um produto para adicionar na lista de compras
 
 Então o produto deverá ser adicionado normalmente na lista de compras
+
+***
+
 
 **CT004** –  Realizar exclusão de Produto na lista de compras 
 
